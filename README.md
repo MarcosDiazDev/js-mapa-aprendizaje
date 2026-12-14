@@ -30,3 +30,13 @@ siguiendo un programa de 6 fases con Mentor JS.
 ## Proyecto final
 
 (Se completa al llegar a Fase 5.8 — link a la app full-stack desplegada.)
+
+## Cómo ejecutarlo
+
+Necesitas Node.js. Por ejemplo:
+
+```bash
+git clone https://github.com/MarcosDiazDev/js-mapa-aprendizaje.git
+cd js-mapa-aprendizaje
+node 03-condicionales/clasificador.js
+```
