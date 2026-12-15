@@ -11,8 +11,8 @@ siguiendo un programa de 6 fases con Mentor JS.
 | 01  | Variables y tipos        | ✅     | [01-variables-tipos](./01-variables-tipos)         |
 | 02  | Operadores y coerción    | ✅     | [02-operadores-coercion](./02-operadores-coercion) |
 | 03  | Condicionales            | ✅     | [03-condicionales](./03-condicionales)             |
-| 04  | Loops                    | 🔲     | —                                                  |
-| 05  | Funciones                | 🔲     | —                                                  |
+| 04  | Loops                    | ✅     | [04-loops](./04-loops)                             |
+| 05  | Funciones                | ✅     | [05-funciones](./05-funciones)                     |
 | 06  | Arrays y métodos         | 🔲     | —                                                  |
 | 07  | Objetos                  | 🔲     | —                                                  |
 | 08  | Scope y hoisting         | 🔲     | —                                                  |
